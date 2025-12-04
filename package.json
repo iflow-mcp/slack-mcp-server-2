@@ -1,5 +1,5 @@
 {
-  "name": "@ubie-oss/slack-mcp-server",
+  "name": "@iflow-mcp/slack-mcp-server",
   "version": "0.1.4",
   "description": "A Slack MCP server",
   "main": "dist/index.js",
